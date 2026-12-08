@@ -1,6 +1,6 @@
 # Informe individual — Hábitos de sueño de mamíferos
 
-**Autor/a:** [Fernando López]  
+**Autor/a:** [Batmancito02]  
 **Fecha:** 08/12/2026  
 **Versión de los datos:** `datos/datos.csv` — conjunto `msleep` de `ggplot2`
 
