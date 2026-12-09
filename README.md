@@ -1,3 +1,7 @@
+<img width="451" height="678" alt="image" src="https://github.com/user-attachments/assets/97fcaf6e-0cdf-4ca8-ada3-d135af9e8e2a" />
+
+
+
 # Proyecto 06 · Hábitos de sueño de mamíferos
 
 Análisis exploratorio de datos (EDA) del conjunto **`msleep`**, incluido en el paquete `ggplot2`, para estudiar los hábitos de sueño y algunas características físicas de distintas especies de mamíferos.
